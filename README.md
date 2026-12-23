@@ -1,5 +1,4 @@
 **Smart Metronome**
-![Smart Metronome](Cover.webp)
 The project started with a problem.
 I tried to get better at playing an instrument to the beat.
 
